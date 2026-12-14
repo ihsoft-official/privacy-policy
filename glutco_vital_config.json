@@ -1,8 +1,8 @@
 {
   "android_approving":false,
-  "ios_approving": false,
+  "ios_approving": true,
   "interstitial_frequency": 3,
-  "connection_enabled":true,
+  "connection_enabled":false,
   "connection_report_email":"ih7063768@gmail.com"
   
 }
